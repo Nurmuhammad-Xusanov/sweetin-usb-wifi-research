@@ -1,0 +1,11 @@
+*.img
+*.ko
+*.apk
+*.bin
+*.png
+*.jpg
+*.log
+out/
+kernel/
+clang/
+repack*/

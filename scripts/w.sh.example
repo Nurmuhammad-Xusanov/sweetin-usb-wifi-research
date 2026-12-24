@@ -1,0 +1,1 @@
+su -c "sh /data/adb/modules/rtl8188fu_wifi/usb_wifi.sh 'YOUR_SSID' 'YOUR_PASSWORD' safe"
